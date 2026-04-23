@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Walter+Turncoat&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Google Sans", sans-serif;
+}
+
+h1 {
+    font-family: "Walter Turncoat", cursive;
+    color: white;
+    font-size: 3.6em;
+    line-height: 1em;
+
+}
+
+h2 {
+    font-weight: 300;
+    position: relative;
+    top: -0.2em;
+    left: -1em;
+}
+
+#portada {
+    min-height: 100vh;
+    background-image: url(img/mar.jpg);
+    background-size: cover;
+    background-position: center bottom 70%;
+    color: white;
+    text-align: center;
+}
+
+header {
+    padding: 1em;
+    min-height: 15vh;
+}
+
+#logo {
+    font-family: "Walter Turncoat", cursive;
+    color: white;
+    font-size: 3em;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 0.5em;
+    display: inline-block; /* para q funcione el margin */
+}
+
+nav a {
+    color: white;
+    margin: 0 1em;
+}
+
+#textos {
+    min-height: 75vh;
+    align-content: center;
+}
+
+#portada #textos a {
+    background-color: white;
+    color: black;
+    padding: 0.5em 1em;
+    display: inline-block;
+    border-radius: 50px;
+    margin-top: 1em;
+}
+
+#portada #textos #invertido {
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+}
+
+#secdos{
+    background-color: brown;
+    color: white;
+
+}
+
+/* TABLET */
+@media all and (min-width:768px) {
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        min-height: 10vh;
+    }
+
+    #logo {
+        margin: 0;
+    }
+
+    #textos {
+    font-size: 1.3em;
+    }
+}
+
+/* DESKTOP */
+@media all and (min-width:1200px) {
+    #portada h1{
+        font-size: 4.5em;
+    }
+
+    #portada h2{
+        font-size: 2.5em;
+        font-weight: 200;
+    }
+}
