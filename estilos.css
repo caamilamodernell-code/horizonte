@@ -23,7 +23,7 @@ h1 {
 
 }
 
-h2 {
+#portada h2 {
     font-weight: 300;
     position: relative;
     top: -0.2em;
@@ -80,10 +80,51 @@ nav a {
 }
 
 #secdos{
-    background-color: brown;
+    background-color: rgb(3, 47, 72);
     color: white;
-
+    padding: 2em;
+    min-height: 100vh;
+    align-content: center;
 }
+
+#secdos h2{
+    font-family: "Walter Turncoat", cursive;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    font-size: 3em;
+    margin-bottom: 0.5em;
+    width: 100%;
+}
+
+#secdos article{
+    padding: 1em;
+    background-color: white;
+    color: black;
+    border-bottom: 10px solid rgb(100, 161, 197);
+    margin-bottom: 1em;
+    border-radius: 5px;
+    display: flex; /* para hablarle a todos los elementos dentro */
+    flex-direction: column;
+    gap: 1em;
+    align-items: start;
+    position: relative;
+    padding-bottom: 4em;
+}
+
+#secdos article h3{
+    font-size: 1.2em;
+}
+
+#secdos article a{
+    border: 1px solid rgb(100, 161, 197);
+    color:rgb(100, 161, 197) ;
+    border-radius: 50px;
+    padding: 0.5em 0.8em;
+    position: absolute;
+    bottom: 1em;
+    right: 1em;
+}
+
 
 /* TABLET */
 @media all and (min-width:768px) {
@@ -99,18 +140,35 @@ nav a {
     }
 
     #textos {
-    font-size: 1.3em;
+        font-size: 1.3em;
+    }
+
+    #secdos {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1em;
+        padding: 4em;
+    }
+
+    #secdos article {
+        flex-basis: 40%;
+        flex-grow: 1;
+        margin-bottom: 0;
     }
 }
 
 /* DESKTOP */
 @media all and (min-width:1200px) {
-    #portada h1{
+    #portada h1 {
         font-size: 4.5em;
     }
 
-    #portada h2{
+    #portada h2 {
         font-size: 2.5em;
         font-weight: 200;
+    }
+
+    #secdos article {
+        flex-basis: 30%;
     }
 }
